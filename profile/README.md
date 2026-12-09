@@ -22,8 +22,8 @@ has had nothing comparable that is free and open. GLOSSA is building it:
 - **For readers**, a way into a passage through the people who have read it most closely.
 - **For scholars**, reception history at the scale of the whole Bible, with every text traceable
   to its source.
-- **For everyone**, a commons: every text is public domain and the whole collection is free to
-  download, cite and reuse.
+- **For everyone**, a commons: free to read, and the whole collection is free to download and
+  cite. Most texts are in the public domain, and every work states its own licence.
 
 ## Read, study, take part
 
