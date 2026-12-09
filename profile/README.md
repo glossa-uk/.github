@@ -2,49 +2,42 @@
 
 **The Bible beside two thousand years of its commentators.**
 
-GLOSSA is an open research platform that sets each verse of the Bible next to what has been
-written about it. It brings together 21 public-domain translations in at least ten languages
-and 44 commentary sources, from the Church Fathers and Thomas Aquinas's *Catena Aurea* to
-Matthew Henry, the Haydock Bible, the Jewish commentators Rashi, Ibn Ezra, Ramban and Sforno,
-the Targums and the Midrash Rabbah. Everything is lined up verse by verse, so you can read a
-passage and see, in one place, how readers across the centuries and traditions understood it.
+In the medieval *Glossa Ordinaria*, scripture sat in the middle of the page and the voices of
+its interpreters filled the margins around it. A reader never met the text alone: Augustine,
+Jerome and Bede were there beside each verse. GLOSSA brings that page back, open to everyone.
 
-GLOSSA is modelled on the [Dartmouth Dante Project](https://dante.dartmouth.edu), which did the
-same for Dante's *Commedia*. It is co-directed by Prof. George Corbett (School of Divinity,
-University of St Andrews) and Dipankar Sarkar.
+Each verse of the Bible is set next to what has been written about it: the Church Fathers,
+Thomas Aquinas's *Catena Aurea*, Rashi, Ibn Ezra and Ramban, the Targums and the Midrash,
+Matthew Henry and the Haydock Bible, across 21 translations in at least ten languages. You can
+read a passage and see, in one place, how readers in different centuries and traditions
+understood it, and where they disagreed.
 
-## Find GLOSSA
+## Why it matters
 
-- **[glossa.uk](https://glossa.uk)**: every book, chapter and verse, with its translations and
+Dante's *Commedia* has had this for decades: the
+[Dartmouth Dante Project](https://dante.dartmouth.edu) made seven centuries of its commentary
+searchable, and it changed how Dante is studied. The Bible, the most commented-on text of all,
+has had nothing comparable that is free and open. GLOSSA is building it:
+
+- **For readers**, a way into a passage through the people who have read it most closely.
+- **For scholars**, reception history at the scale of the whole Bible, with every text traceable
+  to its source.
+- **For everyone**, a commons: every text is public domain and the whole collection is free to
+  download, cite and reuse.
+
+## Read, study, take part
+
+- **[glossa.uk](https://glossa.uk)**: every book, chapter and verse with its translations and
   commentary. Free, no sign-in.
-- **[app.glossa.uk](https://app.glossa.uk)**: the research app. Search, keep private notes, help
-  transcribe old commentaries, and ask a research assistant that shows its sources.
-- **[The open dataset](https://huggingface.co/datasets/glossa-uk/glossa-registry)**: the whole
-  collection, free to download and reuse.
-- **Contact**: [contact@glossa.uk](mailto:contact@glossa.uk)
+- **[app.glossa.uk](https://app.glossa.uk)**: search by meaning, keep private notes, help
+  transcribe old commentaries, and ask an assistant that shows its sources.
+- **[The open collection](https://huggingface.co/datasets/glossa-uk/glossa-registry)**: free to
+  download and reuse.
+- **[Partner with us](https://glossa.uk/vision#partners)**: contribute sources, review, teach,
+  or research with us.
 
-## Our repositories
+GLOSSA is co-directed by Prof. George Corbett (School of Divinity, University of St Andrews)
+and Dipankar Sarkar. It owes much to the open work of Tyndale House's STEPBible, Open
+Scriptures, Clear Bible, Historical Christian Faith, Sefaria, CCEL, New Advent and eBible.org.
 
-| Repository | What it is |
-|---|---|
-| [www-glossa-uk](https://github.com/glossa-uk/www-glossa-uk) | The public website, glossa.uk |
-| [web-glossa-uk](https://github.com/glossa-uk/web-glossa-uk) | The research app, app.glossa.uk |
-| [app-glossa-uk](https://github.com/glossa-uk/app-glossa-uk) | The phone and tablet app, with offline reading |
-| [api-glossa-uk](https://github.com/glossa-uk/api-glossa-uk) | The engine behind the site and apps, which also builds the collection |
-| [models-glossa-uk](https://github.com/glossa-uk/models-glossa-uk) | The models that let you search by meaning across languages |
-
-These are private for now. If you would like access for research, write to
-[contact@glossa.uk](mailto:contact@glossa.uk).
-
-## Related open projects
-
-We keep copies of open projects that work on the same questions. Each has its own licence and
-its own authors; please credit and contribute to the originals.
-
-| Project | Why it matters to GLOSSA |
-|---|---|
-| [Commentaries-Database](https://github.com/glossa-uk/Commentaries-Database) (from [HistoricalChristianFaith](https://github.com/HistoricalChristianFaith/Commentaries-Database)) | The Church Fathers and later writers arranged by Bible verse, the same shape as GLOSSA's commentary |
-| [STEPBible-Data](https://github.com/glossa-uk/STEPBible-Data) (from [STEPBible / Tyndale House](https://github.com/STEPBible/STEPBible-Data)) | Word-by-word Hebrew and Greek, dictionaries, and tables for matching verse numbers between Bibles |
-| [morphhb](https://github.com/glossa-uk/morphhb) (from [Open Scriptures](https://github.com/openscriptures/morphhb)) | The Hebrew Bible with every word identified, for reading Jewish commentary against the original |
-| [macula-greek](https://github.com/glossa-uk/macula-greek) (from [Clear Bible](https://github.com/Clear-Bible/macula-greek)) | The Greek New Testament with grammar and word meanings, for reading the Greek commentators closely |
-| [bible_databases](https://github.com/glossa-uk/bible_databases) (from [scrollmapper](https://github.com/scrollmapper/bible_databases)) | Many Bible versions plus a large open list of cross-references between passages |
+[contact@glossa.uk](mailto:contact@glossa.uk)
